@@ -1,25 +1,25 @@
-# Written by jjforge's release workflow for v0.8.0. Edits here are lost.
+# Written by jjforge's release workflow for v0.9.0. Edits here are lost.
 class Jf < Formula
   desc "Command-line client for jjforge, a forge for Jujutsu repositories"
   homepage "https://jjforge-docs.nca-apprentices.dev"
-  version "0.8.0"
+  version "0.9.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/nca-apprentices/jjforge/releases/download/v0.8.0/jf-aarch64-apple-darwin"
-      sha256 "1cd2f395baa70375438a904a74552cf0114d774ad29fba2b2385f09ab6e7bb73"
+      url "https://github.com/nca-apprentices/jjforge/releases/download/v0.9.0/jf-aarch64-apple-darwin"
+      sha256 "528adc233a4d349976f01d857270e861c60e3a8ab1fd23d2c838609878b79252"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nca-apprentices/jjforge/releases/download/v0.8.0/jf-aarch64-unknown-linux-gnu"
-      sha256 "3c891eea9f74bde9e8093f61c75bb81e1bf7dbd6a4e0269ecde9c77686166b27"
+      url "https://github.com/nca-apprentices/jjforge/releases/download/v0.9.0/jf-aarch64-unknown-linux-gnu"
+      sha256 "1fa3dbc3bb62a40946de5d46faf9fd69a7d98ed15aac6f73536ad02e9a8689b4"
     end
     on_intel do
-      url "https://github.com/nca-apprentices/jjforge/releases/download/v0.8.0/jf-x86_64-unknown-linux-gnu"
-      sha256 "6407a2c4ac6ea53930b98ffcc571075ac97e77171dcf81a1d937214233c26652"
+      url "https://github.com/nca-apprentices/jjforge/releases/download/v0.9.0/jf-x86_64-unknown-linux-gnu"
+      sha256 "19f9b1ae89afe253c7ae6f12d99b71a6ad3b49c434afb201222865e93ea24118"
     end
   end
 
